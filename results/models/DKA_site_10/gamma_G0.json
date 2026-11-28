@@ -1,0 +1,15 @@
+{
+  "held": "DKA_site_10",
+  "stream": "recent_reference",
+  "model": "G0",
+  "parameters": {
+    "lb": -5.0,
+    "ls": 4.1288335896484405
+  },
+  "cal_crps": 123.70757314040564,
+  "success": true,
+  "iterations": 25,
+  "at_bound": [
+    "lb"
+  ]
+}

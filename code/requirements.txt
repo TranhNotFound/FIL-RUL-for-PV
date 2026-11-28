@@ -1,0 +1,6 @@
+numpy>=2.0
+pandas
+scipy
+xgboost==3.4.1
+pvlib
+pytz

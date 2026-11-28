@@ -1,0 +1,132 @@
+[
+  {
+    "source": "causal_power_filter.py",
+    "destination": "code/power_filter.py",
+    "method": "copy"
+  },
+  {
+    "source": "kalman_em_core.py",
+    "destination": "code/kalman.py",
+    "method": "extract matrices/constants only"
+  },
+  {
+    "source": "recent_only_sensitivity_core.py + matured_bank_objective_core.py + trajectory_safety_core.py + audit_bank_extrapolation_objective.py + xgb_feedback_core.py",
+    "destination": "code/recent.py",
+    "method": "extract fixed-policy functions; remove all experiment imports"
+  },
+  {
+    "source": "xgb_feedback_core.py",
+    "destination": "code/readout.py",
+    "method": "extract Actor/collect/site_weights; path-free fit and portable export"
+  },
+  {
+    "source": "recent_gamma_stable.py + experiment_recent_gamma_stable.py",
+    "destination": "code/gamma.py",
+    "method": "specialize stable CDF and warm-fit to G0 only"
+  },
+  {
+    "source": "nonlinear_gamma.ipynb cells 3/19/23 + experiment_power_bilateral_before_wcpr.py",
+    "destination": "code/raw_weather.py",
+    "method": "extract weather/daily functions; remove unrelated notebook cells"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_10.npz",
+    "destination": "Dataset/processed/DKA_site_10.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_11.npz",
+    "destination": "Dataset/processed/DKA_site_11.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_12.npz",
+    "destination": "Dataset/processed/DKA_site_12.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_13.npz",
+    "destination": "Dataset/processed/DKA_site_13.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_14.npz",
+    "destination": "Dataset/processed/DKA_site_14.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_16A.npz",
+    "destination": "Dataset/processed/DKA_site_16A.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_19.npz",
+    "destination": "Dataset/processed/DKA_site_19.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_20.npz",
+    "destination": "Dataset/processed/DKA_site_20.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_23.npz",
+    "destination": "Dataset/processed/DKA_site_23.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_3.npz",
+    "destination": "Dataset/processed/DKA_site_3.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_7.npz",
+    "destination": "Dataset/processed/DKA_site_7.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_wcpr_v3_decomposition_ablation\\data\\DKA_site_8.npz",
+    "destination": "Dataset/processed/DKA_site_8.npz",
+    "method": "numeric export + static features + quality/mask/TMY denominator; timezone normalized to Darwin wall-time"
+  },
+  {
+    "source": "results_recent_adaptive_memory/DKA_site_3_models.pkl",
+    "destination": "results/models/DKA_site_3",
+    "method": "export reference heads only to portable JSON"
+  },
+  {
+    "source": "results_recent_adaptive_memory/DKA_site_7_models.pkl",
+    "destination": "results/models/DKA_site_7",
+    "method": "export reference heads only to portable JSON"
+  },
+  {
+    "source": "results_recent_adaptive_memory/DKA_site_8_models.pkl",
+    "destination": "results/models/DKA_site_8",
+    "method": "export reference heads only to portable JSON"
+  },
+  {
+    "source": "results_recent_adaptive_memory/DKA_site_10_models.pkl",
+    "destination": "results/models/DKA_site_10",
+    "method": "export reference heads only to portable JSON"
+  },
+  {
+    "source": "results_recent_adaptive_memory/DKA_site_16A_models.pkl",
+    "destination": "results/models/DKA_site_16A",
+    "method": "export reference heads only to portable JSON"
+  },
+  {
+    "source": "results_recent_adaptive_memory/DKA_site_20_models.pkl",
+    "destination": "results/models/DKA_site_20",
+    "method": "export reference heads only to portable JSON"
+  },
+  {
+    "source": "results_recent_gamma_stable/environment.json",
+    "destination": "results/context/original_environment.json",
+    "method": "copy"
+  },
+  {
+    "source": "wcpr_v3_decomposition_ablation.py: features",
+    "destination": "code/recent.py: static_context",
+    "method": "observable-only reconstruction; discard legacy PF/state slots overwritten by Recent"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "site": "DKA_site_3",
+  "pvlib": "0.16.1",
+  "raw_to_daily_max_absolute_error": 5.684341886080802e-14,
+  "raw_to_weekly_max_error": 0.0
+}

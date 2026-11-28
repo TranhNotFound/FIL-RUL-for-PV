@@ -1,0 +1,50 @@
+{
+  "original_run_date": "2026-11-16",
+  "restructure_date": "2026-11-28",
+  "policy": "fixed Recent h26/e4/beta.25",
+  "gamma": "G0 only: log beta/log sigma; no bias correction",
+  "primary_sites": [
+    "DKA_site_3",
+    "DKA_site_7",
+    "DKA_site_8",
+    "DKA_site_10",
+    "DKA_site_16A",
+    "DKA_site_20"
+  ],
+  "source_sites": [
+    "DKA_site_10",
+    "DKA_site_11",
+    "DKA_site_12",
+    "DKA_site_13",
+    "DKA_site_14",
+    "DKA_site_16A",
+    "DKA_site_19",
+    "DKA_site_20",
+    "DKA_site_23",
+    "DKA_site_3",
+    "DKA_site_7",
+    "DKA_site_8"
+  ],
+  "thresholds": [
+    0.9,
+    0.875,
+    0.85
+  ],
+  "primary_rows_per_model": 234,
+  "origins_per_site_threshold": 13,
+  "origin_stride_weeks": 4,
+  "eval_window": "0 < true RUL <=52",
+  "calibration": "up to26 evenly spaced origins per source site/threshold across full pre-EOL history; source OOF only",
+  "teacher": "frozen retrospective additive health / factor; first of13finiteweeks<=threshold",
+  "original_results": "results_recent_gamma_stable/scored_origins.csv; recent_reference/{point,G0}",
+  "health_rate_source": "results_recent_adaptive_memory/{held}_predictions.csv; fixed_h26_e4_b0.25/refit",
+  "limits": [
+    "Reused six event-site cohort; no prospective physical-failure validation",
+    "Gamma G0 intervals overcover and are very wide",
+    "Frozen normalizers/masks/teacher are provided for conditional reproduction; raw rebuild alone does not regenerate all legacy teacher/context selection"
+  ],
+  "new_training_performed": false,
+  "context_features": "Rebuilt107 columns from observable weekly history, calendar,mask and selected Recent path; no external feature-cache",
+  "raw_preprocessing_smoke": "context/raw_preprocessing_smoke.json",
+  "refit_smoke": "context/refit_smoke.json"
+}

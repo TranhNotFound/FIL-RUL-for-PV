@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "held": "DKA_site_3",
+      "state_head_max_error": 1.1102230246251565e-16,
+      "point_max_error": 1.4495071809506044e-12,
+      "G0_quantile_max_error": 5.7980287238024175e-12,
+      "G0_CRPS_max_error": 7.815970093361102e-13
+    },
+    {
+      "held": "DKA_site_7",
+      "state_head_max_error": 1.1102230246251565e-16,
+      "point_max_error": 1.9895196601282805e-13,
+      "G0_quantile_max_error": 1.9895196601282805e-12,
+      "G0_CRPS_max_error": 1.5276668818842154e-13
+    },
+    {
+      "held": "DKA_site_8",
+      "state_head_max_error": 1.1102230246251565e-16,
+      "point_max_error": 1.1368683772161603e-12,
+      "G0_quantile_max_error": 2.114575181622058e-11,
+      "G0_CRPS_max_error": 1.9895196601282805e-12
+    },
+    {
+      "held": "DKA_site_10",
+      "state_head_max_error": 1.1102230246251565e-16,
+      "point_max_error": 5.186961971048731e-13,
+      "G0_quantile_max_error": 8.526512829121202e-12,
+      "G0_CRPS_max_error": 7.247535904753022e-13
+    },
+    {
+      "held": "DKA_site_16A",
+      "state_head_max_error": 1.1102230246251565e-16,
+      "point_max_error": 1.6200374375330284e-12,
+      "G0_quantile_max_error": 2.8990143619012088e-12,
+      "G0_CRPS_max_error": 1.1937117960769683e-12
+    },
+    {
+      "held": "DKA_site_20",
+      "state_head_max_error": 1.1102230246251565e-16,
+      "point_max_error": 1.0942358130705543e-12,
+      "G0_quantile_max_error": 4.320099833421409e-12,
+      "G0_CRPS_max_error": 5.684341886080801e-13
+    }
+  ],
+  "preprocessing_site": "DKA_site_3",
+  "preprocessing_max_error": 3.3306690738754696e-16,
+  "prefix_invariance_checked": true,
+  "models": [
+    "point",
+    "G0"
+  ],
+  "rul_rows": 468,
+  "health_rate_rows": 1078,
+  "scope": "Forward replay + exported heads + G0 distributions + daily-to-weekly preprocessing; no full raw retraining"
+}
